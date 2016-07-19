@@ -9,6 +9,7 @@ _Those lists are unordered._
 - [ ] write more Blog posts
 - [ ] write Wiki pages (especially for the JS scripts)
 - [ ] tune the reference system
+- [ ] add Disqus to the Blog posts
 
 ## Coming soon
 - [ ] add more Share buttons to the posts
