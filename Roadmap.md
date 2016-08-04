@@ -8,7 +8,6 @@ _Those lists are unordered._
 - [ ] write more Blog posts
 - [ ] write Wiki pages (especially for the JS scripts)
 - [ ] tune the reference system
-- [ ] add Disqus to the Blog posts
 
 ## Coming soon
 - [ ] add more Share buttons
@@ -16,6 +15,7 @@ _Those lists are unordered._
 - [ ] tune the picture's links
 
 ## Done
+- [x] add Disqus to the Blog posts
 - [x] improve the Photo's layout for mobile
 - [x] port the TicTacToe game (from an old website)
 - [x] automatic layout for the Photos gallery page
