@@ -15,6 +15,7 @@ _Those lists are unordered._
 - [ ] tune the picture's links
 
 ## Done
+- [x] the Atom 1.0 feed is now valid
 - [x] add Disqus to the Blog posts
 - [x] improve the Photo's layout for mobile
 - [x] port the TicTacToe game (from an old website)
